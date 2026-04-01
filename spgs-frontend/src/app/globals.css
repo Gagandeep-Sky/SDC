@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Force the page to fill the screen */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #f9fafb; /* Soft gray background */
+}
+
+input, textarea {
+  font-family: inherit;
+}
